@@ -1,0 +1,379 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Performance — SafeSync Staff &amp; Sales Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="40a267d77a645ae5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'safesync-navy': '#14243A',
+        'safesync-red': '#E31B2B',
+        'primary': '#14243A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#213148',
+        'on-primary-container': '#D4E3FF',
+        'secondary': '#BB001C',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDEB',
+        'on-secondary-container': '#930013',
+        'background': '#F3F4F6',
+        'on-background': '#263445',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F9FAFB',
+        'surface-container-low': '#F3F4F6',
+        'surface-container': '#E5E7EB',
+        'surface-container-high': '#D1D5DB',
+        'on-surface': '#263445',
+        'on-surface-variant': '#515F72',
+        'outline': '#9CA3AF',
+        'outline-variant': '#E5E7EB',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'info': '#1D4ED8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+    <!-- Persistent Left Sidebar -->
+    <aside id="sidebar" class="w-64 shrink-0 bg-safesync-navy text-on-primary min-h-screen hidden lg:flex flex-col justify-between">
+      <div>
+        <div class="h-16 px-6 flex items-center gap-3 border-b border-primary-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYVt_4nw1ACT8cqZzZhUfhxP78UwN8y-ITbj6TGlk7VV7DTEIIpYMvTaCUDl8ntvYP6Elhb9BnBfJwpcXTcE5gXxuOYmvGDS1dkRZC1tOgZ3neLyiWK8UY53briBB2-5hqFqHgpcuxd8x-pAVOnnvbszYRcocj-jx5oY-ZHMmnJYKxdKGi0UWZPB93xuTTOYVuQZSOE9ytFP0L7KconDr5z4tFPQqGClCW1lRjH9YCPmY" alt="SafeSync" class="w-10 h-10 object-contain shrink-0" data-stitch-original-src="b83ee7e43ea1c13e===../../images/ss-logo2.png">
+          <div>
+            <span class="font-headline text-title-lg text-on-primary block leading-none">SafeSync</span>
+            <span class="font-body text-label-sm text-on-primary-container block mt-0.5">Sales &amp; CRM Portal</span>
+          </div>
+        </div>
+
+        <nav aria-label="Main navigation" class="p-4 flex flex-col gap-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change">
+            <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="../my-targets/MyTargets.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change">
+            <i data-lucide="target" class="w-4 h-4"></i>
+            <span>My Targets</span>
+          </a>
+          <a href="../clients/Clients.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change">
+            <i data-lucide="building-2" class="w-4 h-4"></i>
+            <span>Clients</span>
+          </a>
+          <a href="../prospects/Prospects.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change">
+            <i data-lucide="briefcase" class="w-4 h-4"></i>
+            <span>Prospects</span>
+          </a>
+          <a href="../activities/Activities.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change">
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            <span>Activities</span>
+          </a>
+          <a href="../team-performance/TeamPerformance.html" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded bg-primary-container text-on-primary font-label text-label-lg">
+            <span class="flex items-center gap-3">
+              <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+              <span>Team Performance</span>
+            </span>
+            <span class="w-1.5 h-1.5 rounded-full bg-safesync-red"></span>
+          </a>
+          <a href="../staff-management/StaffManagement.html" class="flex items-center justify-between px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <i data-lucide="users" class="w-4 h-4"></i>
+              <span>Staff Management</span>
+            </span>
+            <span class="px-1.5 py-0.5 rounded bg-safesync-red text-on-secondary font-label text-label-sm">Admin</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-primary-container flex flex-col gap-1">
+        <button type="button" onclick="showToast(&#39;Manager view permissions active.&#39;)" class="w-full flex items-center gap-3 px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change text-left">
+          <i data-lucide="settings" class="w-4 h-4"></i>
+          <span>Settings</span>
+        </button>
+        <a href="../login/Login.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-primary-container hover:bg-primary-container hover:text-on-primary font-body text-body-md transition-colors duration-state-change">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+          <span>Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="h-16 bg-surface border-b border-outline-variant px-6 flex items-center justify-between sticky top-0 z-20">
+        <div class="flex items-center gap-3">
+          <button type="button" id="mobile-menu-btn" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-outline-variant text-on-surface hover:bg-surface-subtle">
+            <i data-lucide="menu" class="w-4 h-4"></i>
+          </button>
+          <h1 class="font-headline text-headline-md text-on-surface">Team Performance</h1>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <button type="button" onclick="showToast(&#39;Team achieved 88% of December target.&#39;)" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-outline-variant bg-surface text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface">
+            <i data-lucide="bell" class="w-4 h-4"></i>
+            <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-safesync-red"></span>
+          </button>
+          <div class="flex items-center gap-3 pl-4 border-l border-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-safesync-navy text-on-primary flex items-center justify-center font-label text-label-md">WN</div>
+            <div class="hidden sm:block">
+              <p class="font-label text-label-md text-on-surface leading-tight">Wanjiku Njoroge</p>
+              <p class="font-body text-body-sm text-on-surface-variant leading-tight">Sales Manager • Nairobi</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-6 flex flex-col gap-6">
+        <!-- Filters -->
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <p class="font-body text-body-md text-on-surface-variant">Management oversight of quota attainment, paying clients brought in, and performance ratings.</p>
+          <div class="flex flex-wrap items-center gap-3">
+            <select id="tier-filter" aria-label="Filter by performance tier" class="rounded border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface">
+              <option value>All Performance Tiers</option>
+              <option value="Better">85%+ Better</option>
+              <option value="Good">50%–84% Good</option>
+              <option value="Worse">20% &amp; Below Worse</option>
+            </select>
+            <select id="emp-filter" aria-label="Filter by employee" class="rounded border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface">
+              <option value>All Sales Representatives</option>
+              <option value="Brian Ochieng">Brian Ochieng</option>
+              <option value="Faith Muthoni">Faith Muthoni</option>
+              <option value="Wanjiku Njoroge">Wanjiku Njoroge</option>
+              <option value="Kevin Kiprop">Kevin Kiprop</option>
+              <option value="Amina Hassan">Amina Hassan</option>
+            </select>
+            <select id="period-filter" aria-label="Reporting period" class="rounded border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface">
+              <option value="Dec 2026">December 2026</option>
+              <option value="Q4 2026">Q4 2026</option>
+              <option value="Nov 2026">November 2026</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Performance Tier Legend Strip -->
+        <section class="bg-surface border border-outline-variant rounded-md p-4 shadow-sm flex flex-wrap items-center justify-between gap-4">
+          <span class="font-label text-label-md text-on-surface">Sales Performance Grading Scale (Based on Paying Clients Brought In):</span>
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-md">
+              <span>20% &amp; Below — Worse</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-md">
+              <span>50% — Good</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span>85%+ — Better</span>
+            </span>
+          </div>
+        </section>
+
+        <!-- 4 Team KPIs -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+          <article class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm">
+            <span class="font-label text-label-md text-on-surface-variant">Total Team Target</span>
+            <p class="font-headline text-display-lg text-on-surface tabular-nums mt-2">KES 8.50M</p>
+            <p class="font-body text-body-sm text-on-surface-variant mt-1">5 active sales representatives</p>
+          </article>
+          <article class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm">
+            <span class="font-label text-label-md text-on-surface-variant">Total Team Achievement</span>
+            <p class="font-headline text-display-lg text-success tabular-nums mt-2">KES 6.72M</p>
+            <p class="font-body text-body-sm text-success mt-1">79% overall attainment</p>
+          </article>
+          <article class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm">
+            <span class="font-label text-label-md text-on-surface-variant">Paying Clients Brought In</span>
+            <p class="font-headline text-display-lg text-on-surface tabular-nums mt-2">19</p>
+            <p class="font-body text-body-sm text-on-surface-variant mt-1">5 non-paying / onboarding</p>
+          </article>
+          <article class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm">
+            <span class="font-label text-label-md text-on-surface-variant">Reps at 85%+ (Better)</span>
+            <p class="font-headline text-display-lg text-safesync-red tabular-nums mt-2">3 / 5</p>
+            <p class="font-body text-body-sm text-on-surface-variant mt-1">1 Good (50%) • 1 Worse (20%)</p>
+          </article>
+        </section>
+
+        <!-- Staff Performance Table -->
+        <section class="bg-surface border border-outline-variant rounded-md shadow-sm overflow-hidden">
+          <div class="p-6 border-b border-outline-variant flex items-center justify-between">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Individual Employee Performance</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Quota attainment, paying vs. other clients, and performance tier rating</p>
+            </div>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-subtle border-b border-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant">Employee</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant text-right">Monthly Target</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant text-right">Achievement</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant text-right">Paying Clients</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant text-right">Other Clients</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant">Performance</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant">Rating</th>
+                </tr>
+              </thead>
+              <tbody id="team-tbody" class="divide-y divide-outline-variant"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden fixed bottom-6 right-6 z-50 bg-safesync-navy text-on-primary px-4 py-3 rounded shadow-lg flex items-center gap-2.5">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-safesync-red"></i>
+    <span id="toast-msg" class="font-body text-body-sm">Updated</span>
+  </div>
+
+  <script>
+    const teamData = [
+      { name: 'Brian Ochieng', role: 'Senior Sales Rep • Mombasa', target: 'KES 2,000,000', achieved: 'KES 2,150,000', paying: 6, others: 1, pct: 108 },
+      { name: 'Faith Muthoni', role: 'Enterprise BD • Nairobi', target: 'KES 1,900,000', achieved: 'KES 1,750,000', paying: 5, others: 0, pct: 92 },
+      { name: 'Wanjiku Njoroge', role: 'Sales Manager • Nairobi', target: 'KES 1,800,000', achieved: 'KES 1,548,000', paying: 4, others: 1, pct: 86 },
+      { name: 'Kevin Kiprop', role: 'Sales Rep • Rift Valley', target: 'KES 1,800,000', achieved: 'KES 972,000', paying: 3, others: 2, pct: 54 },
+      { name: 'Amina Hassan', role: 'Business Dev • Nairobi', target: 'KES 1,000,000', achieved: 'KES 200,000', paying: 1, others: 2, pct: 20 }
+    ];
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    function getTier(pct) {
+      if (pct >= 85) return { key: 'Better', label: '85%+ Better', cls: 'bg-success-container text-on-success-container', bar: 'bg-success' };
+      if (pct >= 50) return { key: 'Good', label: '50% Good', cls: 'bg-warning-container text-on-warning-container', bar: 'bg-warning' };
+      return { key: 'Worse', label: '20% Worse', cls: 'bg-error-container text-on-error-container', bar: 'bg-safesync-red' };
+    }
+
+    function renderTeam() {
+      const emp = document.getElementById('emp-filter').value;
+      const tier = document.getElementById('tier-filter').value;
+      const rows = teamData.filter((t) => {
+        const matchEmp = !emp || t.name === emp;
+        const matchTier = !tier || getTier(t.pct).key === tier;
+        return matchEmp && matchTier;
+      });
+      document.getElementById('team-tbody').innerHTML = rows.map((t) => {
+        const info = getTier(t.pct);
+        return `
+          <tr class="hover:bg-surface-subtle">
+            <td class="px-4 py-4">
+              <p class="font-body text-body-md text-on-surface font-medium">${t.name}</p>
+              <p class="font-body text-body-sm text-on-surface-variant">${t.role}</p>
+            </td>
+            <td class="px-4 py-4 font-mono text-mono-md text-on-surface text-right tabular-nums">${t.target}</td>
+            <td class="px-4 py-4 font-mono text-mono-md text-on-surface text-right tabular-nums">${t.achieved}</td>
+            <td class="px-4 py-4 font-mono text-mono-md text-success text-right tabular-nums">${t.paying}</td>
+            <td class="px-4 py-4 font-mono text-mono-md text-on-surface-variant text-right tabular-nums">${t.others}</td>
+            <td class="px-4 py-4 min-w-[160px]">
+              <div class="flex items-center gap-3">
+                <div class="flex-1 h-2 rounded-full bg-surface-container overflow-hidden">
+                  <div class="h-full ${info.bar} rounded-full" style="width: ${Math.min(t.pct, 100)}%"></div>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums w-11 text-right">${t.pct}%</span>
+              </div>
+            </td>
+            <td class="px-4 py-4">
+              <span class="px-2.5 py-1 rounded-full font-label text-label-md ${info.cls}">${info.label}</span>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      renderTeam();
+      document.getElementById('emp-filter').addEventListener('change', renderTeam);
+      document.getElementById('tier-filter').addEventListener('change', renderTeam);
+      document.getElementById('period-filter').addEventListener('change', (e) => showToast(`Loaded ${e.target.value} performance.`));
+
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        const s = document.getElementById('sidebar');
+        s.classList.toggle('hidden');
+        s.classList.toggle('fixed');
+        s.classList.toggle('inset-y-0');
+        s.classList.toggle('left-0');
+        s.classList.toggle('z-40');
+      });
+    });
+  </script>
+
+
+</body></html>

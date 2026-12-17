@@ -1,0 +1,6 @@
+{
+  "name": "SafeSync Staff & Sales Portal",
+  "description": "Sales performance tracking, quota attainment, client management, and CRM portal for SafeSync teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
