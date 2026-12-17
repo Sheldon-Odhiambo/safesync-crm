@@ -48,7 +48,6 @@ The application is built using modern web technologies.
 | Vite | Development and build tooling |
 | Tailwind CSS | Styling |
 | Firebase | Backend services and integrations |
-| Google Gemini API | AI-powered functionality |
 | Lucide React | Interface icons |
 | Motion | UI animations |
 | Express | Server-side functionality |
@@ -92,7 +91,7 @@ Create a `.env.local` file in the project root.
 Add the required environment variables:
 
 ```env
-GEMINI_API_KEY=your_gemini_api_key
+API_KEY=your_api_key
 ```
 
 Add any additional Firebase or service credentials required by your local configuration.
